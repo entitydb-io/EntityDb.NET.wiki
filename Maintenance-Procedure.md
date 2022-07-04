@@ -41,7 +41,7 @@ My personal feeling is that commits should be **Squashed** into the default bran
 
 # [Releases](https://github.com/entitydb-io/EntityDb.NET/releases)
 
-Once code has been squash-merged to the default branch, it's ready to be deployed to the [stable](https://github.com/entitydb-io/EntityDb.NET/deployments/activity_log?environment=stable) environment, which is hosted on [NuGet](https://www.nuget.org/)
+Once code has been squash-merged to the default branch, it's ready to be deployed to the [stable](https://github.com/entitydb-io/EntityDb.NET/deployments/activity_log?environment=stable) environment, which is hosted on [NuGet](https://www.nuget.org/profiles/EntityDb)
 
 In order to start the deployment procedure, you just need to [Draft a new release](https://github.com/entitydb-io/EntityDb.NET/releases/new).
 
