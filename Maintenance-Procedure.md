@@ -21,7 +21,7 @@ All labels come with a description of how to use them. Related labels will start
 5. The pull request should be linked to a Stable Version Number milestone
 7. The pull request should be linked to any related [issues](https://github.com/entitydb-io/EntityDb.NET/issues) (under the `Development` section)
 
-Pull Requests are deployed to the [beta](https://github.com/entitydb-io/EntityDb.NET/deployments/activity_log?environment=beta) environment which is hosted on [MyGet](https://www.myget.org).
+Pull Requests are deployed to the [beta](https://github.com/entitydb-io/EntityDb.NET/deployments/activity_log?environment=beta) environment which is hosted on [MyGet](https://www.myget.org/gallery/entitydb-io-beta).
 
 Whenever a pull request is opened or receives new pushes, it will trigger the [Publish to Beta](https://github.com/entitydb-io/EntityDb.NET/actions/workflows/publish-beta.yml) workflow, which is what triggers the deployment.
 
