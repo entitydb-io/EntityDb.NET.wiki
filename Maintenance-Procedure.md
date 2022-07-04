@@ -2,7 +2,7 @@
 
 ## Stable Version Number
 
-This type of milestone has a title that is a [semantic version number](https://semver.org) with no prerelease or metadata tags (e.g., `7.0.0`)
+This type of milestone has a title that is a [semantic version number](https://semver.org) with no prerelease or metadata tags (e.g., `7.0.0`). Once a Release has been made for the milestone, copy the Release notes into the description of the milestone; if there was no milestone due date, put the date that the Release was deployed as the due date. Finally, close the Milestone!
 
 ## Other
 
