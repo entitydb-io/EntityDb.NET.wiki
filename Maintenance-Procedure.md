@@ -14,7 +14,7 @@ All labels come with a description of how to use them. Related labels will start
 
 # [Pull Requests](https://github.com/entitydb-io/EntityDb.NET/pulls)
 
-1. All code changes should be merged into the default branch through pull requests
+1. All code changes which affect the package (excluding metadata such as README or ICON) should be merged into the default branch through pull requests
 2. The pull request should have a semi-detailed explanation of the changes involved
 3. The pull request should be assigned to either yourself or someone else
 4. The pull request should be labeled for `diff`
