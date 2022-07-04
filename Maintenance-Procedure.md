@@ -12,14 +12,20 @@ In the future, there may be other types of milestones 🤷‍♂️
 
 All labels come with a description of how to use them. Related labels will start with a common prefix (e.g., `diff:`)
 
+# [Issues](https://github.com/entitydb-io/EntityDb.NET/issues)
+
+1. All code changes should be described in as much detail as needed by issues
+2. The issue should be assigned to either yourself or someone else
+3. The issue should be labeled for `feature` or `bug` or `enhancement`
+4. The issue should be linked to a stable Version Number milestone
+
 # [Pull Requests](https://github.com/entitydb-io/EntityDb.NET/pulls)
 
 1. All code changes which affect the package (excluding metadata such as README or ICON) should be merged into the default branch through pull requests
-2. The pull request should have a semi-detailed explanation of the changes involved
-3. The pull request should be assigned to either yourself or someone else
-4. The pull request should be labeled for `diff`
-5. The pull request should be linked to a Stable Version Number milestone
-7. The pull request should be linked to any related [issues](https://github.com/entitydb-io/EntityDb.NET/issues) (under the `Development` section)
+2. The pull request should be assigned to either yourself or someone else
+3. The pull request should be labeled for `diff`
+4. The pull request should be linked to a Stable Version Number milestone
+5. The pull request should be linked to any related [issues](https://github.com/entitydb-io/EntityDb.NET/issues) by using [Closing keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) in the description
 
 Pull Requests are deployed to the [beta](https://github.com/entitydb-io/EntityDb.NET/deployments/activity_log?environment=beta) environment which is hosted on [MyGet](https://www.myget.org/gallery/entitydb-io-beta).
 
