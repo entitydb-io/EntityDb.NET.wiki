@@ -64,15 +64,4 @@ Pretend these do not exist. If I have coded things correctly, all of the code in
 
 
 
-# Installation
-
-# Common Install
-
-I've tried to separate my assumptions about how things should be implemented from how EntityDb fundamentally works. The code that represents lives in  - but at the same time, I think I need to implement this pattern multiple times (once every time I use it), 
-
-You should install 
-
-# Usage
-
-
 NOTE - Right now links go to a directory in the repository. This is a placeholder for if/when a Wiki page is added that goes into more detail about that directory.
