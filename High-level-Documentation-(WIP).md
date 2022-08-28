@@ -23,7 +23,11 @@ dotnet add package EntityDb.Common
 ## Preparation
 Implement these interfaces:
 
+### Commands
+Commands are the things you can do in your system. 
+
 ### Entities
+Entities are the states that describe your system. Any business logic you have depends on the state of these objects
 
 
 ## Usage
