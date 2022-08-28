@@ -1,84 +1,98 @@
-# Meant for Public Use
-
-## [Abstractions](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Abstractions)
+# [Abstractions](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Abstractions)
 Contracts for services that can be used interact with the persistence layer in your application
 
-### Installation
+## Installation
 
 ```sh
 dotnet add package EntityDb.Abstractions
 ```
 
-### Usage
+## Usage
 
 At this time, I don't have any comments on how you should use this package. It is a dependency of every other package, and contains almost no testable code (the only exceptions being a handful of methods on value objects)
 
-## Agents
 
-### [Mvc](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Mvc)
-HttpContext implementations for agents
-
-#### Installation
-
-```sh
-dotnet add package EntityDb.Mvc
-```
-
-#### Usage
-
-
-
-
-## Transactions
-
-### [MongoDb](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.MongoDb)
-MongoDb repository implementations for transactions
-```sh
-dotnet add package EntityDb.MongoDb
-```
-
-### [Npgsql](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Npgsql)
-Postgres implementations for transactions
-```sh
-dotnet add package EntityDb.Npgsql
-```
-
-## Snapshots
-
-### [InMemory](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.InMemory)
-In-memory repository implementations for snapshots
-```sh
-dotnet add package EntityDb.InMemory
-```
-
-## Other
-
-### [Common](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Common)
+# [Common](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Common)
 Implementations for some services which do not necessarily need to be implemented by every single application in their entirety. Additional contracts are introduced to allow for certain behaviors to work generically.
 ```sh
 dotnet add package EntityDb.Mvc
 ```
 
-### [Provisioner](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Provisioner)
+# Agents
+
+## [Mvc](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Mvc)
+HttpContext implementations for agents
+
+### Installation
+
+```sh
+dotnet add package EntityDb.Mvc
+```
+
+### Usage
+
+In your `ConfigureServices` method (in either Program.cs or Startup.cs), call the following extension methods on `IServiceCollection serviceCollection`
+
+```cs
+// This might be redundant, if your application has `IHttpContextAccessor` as a registered service.
+serviceCollection.AddHttpContextAccessor();
+
+// You can configure multiple options - they all need to be named, though
+serviceCollection.Configure<HttpContextAgentSignatureOptions>("Default", (options) =>
+{
+    options.RedactedHeaders = new[] { "Cookie", "Authorization" };
+    options.RedactedValue = "*REDACTED*";
+});
+
+// This registers the implementation of IAgentAccessor
+serviceCollection.AddHttpContextAgentAccessor();
+```
+
+
+
+
+
+
+# Transactions
+
+## [MongoDb](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.MongoDb)
+MongoDb repository implementations for transactions
+```sh
+dotnet add package EntityDb.MongoDb
+```
+
+## [Npgsql](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Npgsql)
+Postgres implementations for transactions
+```sh
+dotnet add package EntityDb.Npgsql
+```
+
+# Snapshots
+
+## [InMemory](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.InMemory)
+In-memory repository implementations for snapshots
+```sh
+dotnet add package EntityDb.InMemory
+```
+
+# Other
+
+## [Provisioner](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Provisioner)
 A tool that allows you to provision certain resources for database providers, such as roles, tables/collections, and username/passwords
 
-#### Installation
+### Installation
 ```sh
 dotnet tool install EntityDb.Provisioner
 ```
 
-#### Usage
+### Usage
 
 ## Internal
 Pretend these do not exist. If I have coded things correctly, all of the code in these packages is internal and not accessible to your application, only to the packages listed above. I just have not figured out how to make the dependent packages bundle the DLLs they need instead of depending on these packages.
 
-1. [Json](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Json) - Provides some JSON-serialization implementations
-2. 
+1. [Json](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Json)
 
-
-
-4. `internal` 
-
+---
 
 
 NOTE - Right now links go to a directory in the repository. This is a placeholder for if/when a Wiki page is added that goes into more detail about that directory.
