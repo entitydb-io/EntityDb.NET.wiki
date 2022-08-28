@@ -12,17 +12,18 @@ dotnet add package EntityDb.Abstractions
 At this time, I don't have any comments on how you should use this package. It is a dependency of every other package, and contains almost no testable code (the only exceptions being a handful of methods on value objects)
 
 # [Common](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Common)
-Implementations for some services which do not necessarily need to be implemented by every single application in their entirety. Additional contracts are introduced to allow for certain behaviors to work generically.
+Implementations for some services which do not necessarily need to be implemented by every single application in their entirety. Additional contracts are introduced to allow for certain behaviors to work generically. The rest of the packages are build with varying degrees of dependency on this package.
 
 ## Installation
 
 ```sh
-dotnet add package EntityDb.Mvc
+dotnet add package EntityDb.Common
 ```
 
 ## Preparation
 Implement these interfaces:
 
+### Entities
 
 
 ## Usage
