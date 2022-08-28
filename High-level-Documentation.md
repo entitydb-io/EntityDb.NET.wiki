@@ -3,13 +3,30 @@
 ## [Abstractions](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Abstractions)
 Contracts for services that can be used interact with the persistence layer in your application
 
+### Installation
+
+```sh
+dotnet add package EntityDb.Abstractions
+```
+
+### Usage
+
+At this time, I don't have any comments on how you should use this package. It is a dependency of every other package, and contains almost no testable code (the only exceptions being a handful of methods on value objects)
+
 ## Agents
 
 ### [Mvc](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Mvc)
 HttpContext implementations for agents
+
+#### Installation
+
 ```sh
 dotnet add package EntityDb.Mvc
 ```
+
+#### Usage
+
+
 
 
 ## Transactions
