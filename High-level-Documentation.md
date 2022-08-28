@@ -1,0 +1,78 @@
+# Meant for Public Use
+
+## [Abstractions](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Abstractions)
+Contracts for services that can be used interact with the persistence layer in your application
+
+## Agents
+
+### [Mvc](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Mvc)
+HttpContext implementations for agents
+```sh
+dotnet add package EntityDb.Mvc
+```
+
+
+## Transactions
+
+### [MongoDb](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.MongoDb)
+MongoDb repository implementations for transactions
+```sh
+dotnet add package EntityDb.MongoDb
+```
+
+### [Npgsql](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Npgsql)
+Postgres implementations for transactions
+```sh
+dotnet add package EntityDb.Npgsql
+```
+
+## Snapshots
+
+### [InMemory](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.InMemory)
+In-memory repository implementations for snapshots
+```sh
+dotnet add package EntityDb.InMemory
+```
+
+## Other
+
+### [Common](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Common)
+Implementations for some services which do not necessarily need to be implemented by every single application in their entirety. Additional contracts are introduced to allow for certain behaviors to work generically.
+```sh
+dotnet add package EntityDb.Mvc
+```
+
+### [Provisioner](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Provisioner)
+A tool that allows you to provision certain resources for database providers, such as roles, tables/collections, and username/passwords
+
+#### Installation
+```sh
+dotnet tool install EntityDb.Provisioner
+```
+
+#### Usage
+
+## Internal
+Pretend these do not exist. If I have coded things correctly, all of the code in these packages is internal and not accessible to your application, only to the packages listed above. I just have not figured out how to make the dependent packages bundle the DLLs they need instead of depending on these packages.
+
+1. [Json](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Json) - Provides some JSON-serialization implementations
+2. 
+
+
+
+4. `internal` 
+
+
+
+# Installation
+
+# Common Install
+
+I've tried to separate my assumptions about how things should be implemented from how EntityDb fundamentally works. The code that represents lives in  - but at the same time, I think I need to implement this pattern multiple times (once every time I use it), 
+
+You should install 
+
+# Usage
+
+
+NOTE - Right now links go to a directory in the repository. This is a placeholder for if/when a Wiki page is added that goes into more detail about that directory.
