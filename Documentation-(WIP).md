@@ -1,3 +1,5 @@
+[API Browser (WIP)](https://www.entitydb.io/dotnet/)
+
 # [Abstractions](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Abstractions)
 Contracts for services that can be used interact with the persistence layer in your application
 
