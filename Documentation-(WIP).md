@@ -1,4 +1,4 @@
-# Check out the [API Browser (WIP)](https://www.entitydb.io/dotnet/)!
+# Check out the [Documentation Website (WIP)](https://entitydb.io)!
 
 It is auto-generated from all the XML document comments in the code base, and I plan on adding other things to it as well.
 
