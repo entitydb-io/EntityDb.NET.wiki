@@ -1,4 +1,8 @@
-[API Browser (WIP)](https://www.entitydb.io/dotnet/)
+# Check out the [API Browser (WIP)](https://www.entitydb.io/dotnet/)!
+
+It is auto-generated from all the XML document comments in the code base, and I plan on adding other things to it as well.
+
+---
 
 # [Abstractions](https://github.com/entitydb-io/EntityDb.NET/tree/main/src/EntityDb.Abstractions)
 Contracts for services that can be used interact with the persistence layer in your application
